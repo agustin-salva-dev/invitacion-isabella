@@ -29,7 +29,7 @@ export const invitationData: InvitationData = {
     ageLabel: "8 años",
     dateDisplay: "21/12/2026",
     monthYearLabel: "21 DE DICIEMBRE 2026",
-    timeLabel: "a las 16:00 hs",
+    timeLabel: "de 15:00 a 19:00 hs",
     isoStart: "2026-12-21T16:00:00-03:00",
   },
   countdown: {
