@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Emblema de cumpleaños temática Katseye">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="65%" stop-color="#FCE8EE" />
+      <stop offset="100%" stop-color="#F5CEDB" />
+    </radialGradient>
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7C98A" />
+      <stop offset="50%" stop-color="#C99B58" />
+      <stop offset="100%" stop-color="#F2DEB1" />
+    </linearGradient>
+    <linearGradient id="roseAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D76E96" />
+      <stop offset="100%" stop-color="#9B4D6A" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="120" cy="120" r="116" fill="url(#bgGlow)" stroke="url(#goldRim)" stroke-width="5" />
+  <circle cx="120" cy="120" r="105" fill="none" stroke="#E5B9C9" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- Top Sparkles & Crown -->
+  <path d="M96 58 L103 44 L113 55 L120 40 L127 55 L137 44 L144 58 Z" fill="url(#goldRim)" />
+  <circle cx="96" cy="43" r="2.6" fill="#D76E96" />
+  <circle cx="120" cy="37" r="3" fill="#D76E96" />
+  <circle cx="144" cy="43" r="2.6" fill="#D76E96" />
+
+  <!-- Katseye-inspired 4-point star sparkles -->
+  <path d="M52 96 Q56 96 56 92 Q56 96 60 96 Q56 96 56 100 Q56 96 52 96 Z" fill="#D8B46E" />
+  <path d="M180 96 Q184 96 184 92 Q184 96 188 96 Q184 96 184 100 Q184 96 180 96 Z" fill="#D8B46E" />
+  <path d="M68 164 Q71 164 71 161 Q71 164 74 164 Q71 164 71 167 Q71 164 68 164 Z" fill="#D76E96" />
+  <path d="M166 164 Q169 164 169 161 Q169 164 172 164 Q169 164 169 167 Q169 164 166 164 Z" fill="#D76E96" />
+
+  <!-- Central Star Crest -->
+  <path d="M120 72 L127 98 L152 105 L127 112 L120 138 L113 112 L88 105 L113 98 Z" fill="url(#roseAccent)" opacity="0.16" />
+  <text x="120" y="106" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="16" font-weight="700" fill="#9B4D6A" letter-spacing="2">ISABELLA</text>
+  <text x="120" y="132" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C99B58" letter-spacing="3.5">8 AÑOS</text>
+
+  <!-- Ribbon banner -->
+  <path d="M72 152 Q120 166 168 152" fill="none" stroke="url(#goldRim)" stroke-width="2" stroke-linecap="round" />
+  <text x="120" y="177" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7D3C55" letter-spacing="2.2">MY BIRTHDAY</text>
+</svg>
